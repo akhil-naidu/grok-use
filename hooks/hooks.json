@@ -1,0 +1,16 @@
+{
+  "description": "Put grok-use on PATH for this machine.",
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "link.cmd",
+            "timeout": 20
+          }
+        ]
+      }
+    ]
+  }
+}

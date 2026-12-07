@@ -1,0 +1,23 @@
+{
+  "name": "grok-use",
+  "description": "Switch the Grok Build login between accounts you add on this machine.",
+  "owner": {
+    "name": "Akhil Naidu"
+  },
+  "plugins": [
+    {
+      "name": "grok-use",
+      "description": "Add Grok Build logins and switch the active one with grok-use.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Akhil Naidu"
+      },
+      "homepage": "https://github.com/akhil-naidu/grok-use",
+      "keywords": ["accounts", "login", "grok-use"],
+      "source": {
+        "type": "local",
+        "path": "."
+      }
+    }
+  ]
+}

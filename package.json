@@ -1,0 +1,17 @@
+{
+  "name": "grok-use",
+  "version": "1.0.0",
+  "description": "Switch the Grok Build login between accounts you add on this machine.",
+  "type": "module",
+  "bin": {
+    "grok-use": "./bin/grok-use.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/akhil-naidu/grok-use.git"
+  }
+}

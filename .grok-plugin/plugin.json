@@ -1,0 +1,12 @@
+{
+  "name": "grok-use",
+  "version": "1.0.0",
+  "description": "Switch the Grok Build login between accounts you add on this machine.",
+  "author": {
+    "name": "Akhil Naidu"
+  },
+  "homepage": "https://github.com/akhil-naidu/grok-use",
+  "repository": "https://github.com/akhil-naidu/grok-use",
+  "license": "MIT",
+  "keywords": ["accounts", "login", "grok-use"]
+}
